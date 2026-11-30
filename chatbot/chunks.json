@@ -1,0 +1,206 @@
+[
+  {
+    "id": "profile",
+    "source": "About",
+    "url": "https://anjalipawar.com/#about",
+    "text": "Anjali Pawar. Helping engineering teams own quality: QA leadership, agentic QA and test automation infrastructure, so they ship fast and still trust every release. Headline numbers on the site: 12+ years building quality; 95% test coverage built; regression cycle cut from 5 days to 10 hours after automation."
+  },
+  {
+    "id": "contact",
+    "source": "Contact",
+    "url": "https://anjalipawar.com/#contact",
+    "text": "Hiring for QA leadership, test automation or AI quality? Anjali Pawar is open to global and remote roles. Contact by email (mail.anjalipawar@gmail.com), LinkedIn (https://www.linkedin.com/in/pawaranjali) or GitHub (https://github.com/pawar-anjali). A résumé can be requested by email."
+  },
+  {
+    "id": "about-1",
+    "source": "About",
+    "url": "https://anjalipawar.com/#about",
+    "text": "12+ years engineering quality into SaaS platforms that scale to 100 million users globally — across startup, acquisition, and enterprise scale. 5 years of that on Playwright automation."
+  },
+  {
+    "id": "about-2",
+    "source": "About",
+    "url": "https://anjalipawar.com/#about",
+    "text": "Started as a tester because I was curious about why software breaks. Stayed because I realised fixing the process was more interesting than fixing the bug."
+  },
+  {
+    "id": "about-3",
+    "source": "About",
+    "url": "https://anjalipawar.com/#about",
+    "text": "Over a decade, the work kept expanding — and so did the scope of what \"QA\" actually meant in practice. It was never just writing test cases. Every sprint, I was in planning sessions translating business requirements into test coverage decisions. Every release, I was the one coordinating across Product, Engineering, and DevOps to define what \"ready to ship\" actually meant. Every quarter, I was building documentation, onboarding playbooks, and team processes that outlasted any single test suite."
+  },
+  {
+    "id": "about-4",
+    "source": "About",
+    "url": "https://anjalipawar.com/#about",
+    "text": "That's when I realised: I wasn't just a QA engineer. I was managing programs."
+  },
+  {
+    "id": "about-5",
+    "source": "About",
+    "url": "https://anjalipawar.com/#about",
+    "text": "The skills came naturally from the work. Backlog management — because someone had to own the test debt and prioritise what got automated first. Stakeholder communication — because QA sits at the intersection of every team and someone had to translate between engineering reality and business expectations. Risk management — because every release is a risk decision, and I was the one making the case for what we could and couldn't ship. Team leadership — because scaling a QA function from one person to twelve means hiring, mentoring, and building a culture of quality, not just a suite of tests."
+  },
+  {
+    "id": "about-6",
+    "source": "About",
+    "url": "https://anjalipawar.com/#about",
+    "text": "Now working on both sides of AI quality, with 2 years in AI testing: AI-assisted testing, and testing non-deterministic LLM output with Promptfoo, DeepEval and LLM-as-a-Judge. Using AI to test better: built an AI-powered QA agent on Playwright MCP, and a test failure finder that tells real regressions apart from automation, environment and performance issues. Testing AI itself: building a RAG application evaluated with DeepEval and Promptfoo."
+  },
+  {
+    "id": "skills-test-automation-frameworks",
+    "source": "Expertise",
+    "url": "https://anjalipawar.com/#expertise",
+    "text": "Skills, Test Automation Frameworks: Playwright, REST Assured, Selenium."
+  },
+  {
+    "id": "skills-programming-ci-cd",
+    "source": "Expertise",
+    "url": "https://anjalipawar.com/#expertise",
+    "text": "Skills, Programming & CI/CD: Java, Python, JavaScript, Jenkins, Docker, Git, GitHub Actions."
+  },
+  {
+    "id": "skills-api-testing-database",
+    "source": "Expertise",
+    "url": "https://anjalipawar.com/#expertise",
+    "text": "Skills, API Testing & Database: REST API, Postman, Swagger, SQL, MongoDB."
+  },
+  {
+    "id": "skills-ai-quality-engineering",
+    "source": "Expertise",
+    "url": "https://anjalipawar.com/#expertise",
+    "text": "Skills, AI & Quality Engineering: Claude, Cursor, GitHub Copilot, Playwright MCP, AI-Assisted Testing, Prompt Engineering, LLM Quality Evaluation, DeepEval, Promptfoo, Non-Deterministic Testing (LLM-based systems), TestRigor, AI Workflow Automation."
+  },
+  {
+    "id": "skills-leadership",
+    "source": "Expertise",
+    "url": "https://anjalipawar.com/#expertise",
+    "text": "Skills, Leadership: Team Leadership & Mentoring, Stakeholder Communication, Cross-Team Collaboration, Program Delivery, OKR Alignment."
+  },
+  {
+    "id": "skills-test-strategy-management",
+    "source": "Expertise",
+    "url": "https://anjalipawar.com/#expertise",
+    "text": "Skills, Test Strategy & Management: Risk-Based Testing, Shift-Left Testing, Quality Gates, Agile, Scrum, SDLC, Sprint Planning, Release & Risk Management, Go/No-Go Decisions, Roadmap Execution."
+  },
+  {
+    "id": "skills-tools",
+    "source": "Expertise",
+    "url": "https://anjalipawar.com/#expertise",
+    "text": "Skills, Tools: Jira, TestRail, Allure, BrowserStack, Confluence, Bugsnag, Grafana, Kibana, New Relic."
+  },
+  {
+    "id": "project-playwright-mcp-test-agent",
+    "source": "Projects",
+    "url": "https://anjalipawar.com/#projects",
+    "text": "Project: Playwright MCP Test Agent. An AI-driven testing workflow using Playwright MCP and Claude to autonomously generate, execute, and evaluate test scenarios for web applications. Exploring self-healing locators, natural language test generation, and autonomous QA agents that reduce manual intervention in the testing lifecycle. Tech: Playwright MCP, Cursor, AI Testing, Python. Link: https://github.com/pawar-anjali"
+  },
+  {
+    "id": "project-test-failure-finder",
+    "source": "Projects",
+    "url": "https://anjalipawar.com/#projects",
+    "text": "Project: Test Failure Finder. When an automation test fails mid-sprint, is it a real regression, a flaky test, the environment or performance? This tool pulls together the Jira ticket, the PR diff, Allure results with run history and the sprint's open bugs, then works out which changed files actually relate to the failure. An LLM turns that evidence into a short report: cause, risk, evidence and what to investigate next. Next up: Promptfoo evals to check the AI's classifications can be trusted. Tech: Java, Cursor, Jira API, GitHub API, Allure, Playwright. Link: https://github.com/pawar-anjali/test-failure-finder"
+  },
+  {
+    "id": "project-playwright-java-automation-framework",
+    "source": "Projects",
+    "url": "https://anjalipawar.com/#projects",
+    "text": "Project: Playwright Java Automation Framework. End-to-end UI automation framework built with Playwright and Java targeting a live web application. Implements Page Object Model for maintainability, Allure Reports for rich test reporting, and Jenkins CI/CD pipeline for automated execution on every build. Tech: Playwright, Java, Jenkins, Allure Reports, CI/CD. Link: https://github.com/pawar-anjali/Automate-website-using-playwright-with-java"
+  },
+  {
+    "id": "project-ai-assisted-portfolio-development",
+    "source": "Projects",
+    "url": "https://anjalipawar.com/#projects",
+    "text": "Project: AI-Assisted Portfolio Development. Built this portfolio site using AI-assisted development, collaborating with Claude by Anthropic to design content architecture, write technical copy, and make platform decisions. Demonstrates practical application of AI tools in a real engineering workflow. Tech: Claude AI, GitHub Actions, GitHub Pages, Prompt Engineering. Link: https://github.com/pawar-anjali/pawar-anjali.github.io"
+  },
+  {
+    "id": "project-rag-policy-assistant",
+    "source": "Projects",
+    "url": "https://anjalipawar.com/#projects",
+    "text": "Project: RAG Policy Assistant (In progress). A RAG assistant that answers questions about product requirements and policies, grounded in the source documents. Built to be tested: a DeepEval and Promptfoo suite will check answer faithfulness, retrieval quality, hallucinations and regressions whenever the prompt or model changes. Tech: RAG, DeepEval, Promptfoo, LLM Evaluation, Python."
+  },
+  {
+    "id": "project-ai-food-fitness-companion",
+    "source": "Projects",
+    "url": "https://anjalipawar.com/#projects",
+    "text": "Project: AI Food & Fitness Companion (In progress). One conversational AI web app for meal planning, Indian home-cooked recipes, exercise suggestions and progress tracking, instead of switching between separate apps. Answers grounded in a curated Indian food catalogue and trusted health references, with every recommendation explained. Every AI answer will be graded by an LLM-as-a-Judge for grounding, safety and fit with the user's preferences. Tech: Conversational AI, RAG, Guardrails, LLM-as-a-Judge."
+  },
+  {
+    "id": "experience-stealth-startup",
+    "source": "Experience",
+    "url": "https://anjalipawar.com/#experience",
+    "text": "Experience: Anjali works at Stealth startup as Founding QA, Jan 2026 - Present. Owns quality end to end as the first QA hire, from requirements to deployment. Built the test automation framework from the ground up and set the test strategy for AI features, including evaluating non-deterministic LLM output. Currently integrating Playwright MCP into the automation framework. Works directly with founders, Product and Engineering, and makes the release calls. Highlights: AI quality testing; Framework built from scratch; Requirements → deployment."
+  },
+  {
+    "id": "experience-cornerstone-ondemand",
+    "source": "Experience",
+    "url": "https://anjalipawar.com/#experience",
+    "text": "Experience: Anjali worked at Cornerstone OnDemand as Lead QA Specialist, Nov 2023 - Nov 2025. Led a 12-member QA team and owned QA strategy across every sprint, partnering with Product, DevOps and leadership on what \"ready to ship\" meant. Set the team's technical direction and OKRs, and took a manual-only QA function to full Playwright automation wired into CI/CD. Highlights: 85% test coverage; Regression 5 days → 10 hours; 40% fewer post-release bugs."
+  },
+  {
+    "id": "experience-edcast",
+    "source": "Experience",
+    "url": "https://anjalipawar.com/#experience",
+    "text": "Experience: Anjali worked at EdCast as Senior QA Engineer, Jun 2016 - Oct 2023. Built UI and API automation for an enterprise SaaS product used globally: a reusable REST Assured framework and 300+ Playwright scripts. Fixed 200+ flaky failures to make the suite trustworthy, and mentored 3 junior engineers. Highlights: 300+ Playwright scripts; Suite reliability 65% → 90%; API testing time cut 50%."
+  },
+  {
+    "id": "experience-wagmob",
+    "source": "Experience",
+    "url": "https://anjalipawar.com/#experience",
+    "text": "Experience: Anjali worked at WAGmob as QA Engineer, May 2014 - May 2016. Built test coverage across mobile, desktop and web from the ground up, with requirement traceability backing every sign-off. Worked closely with developers on defect triage to keep releases moving. Highlights: 500+ test cases; Android, iOS and web; 95% of high-priority bugs fixed in-sprint."
+  },
+  {
+    "id": "career-summary",
+    "source": "Experience",
+    "url": "https://anjalipawar.com/#experience",
+    "text": "Companies Anjali has worked at (career history): Stealth startup as Founding QA (Jan 2026 - Present); Cornerstone OnDemand as Lead QA Specialist (Nov 2023 - Nov 2025); EdCast as Senior QA Engineer (Jun 2016 - Oct 2023); WAGmob as QA Engineer (May 2014 - May 2016)."
+  },
+  {
+    "id": "certifications",
+    "source": "Credentials",
+    "url": "https://anjalipawar.com/#credentials",
+    "text": "Certifications Anjali holds: REST API Testing - REST Assured Java (Udemy, Jan 2023); Mastering Core Java (Udemy, Dec 2024); AI Fluency - Framework and Foundations (Anthropic, Apr 2026); AWS for Beginners (Amazon Web Services, Aug 2026)."
+  },
+  {
+    "id": "education",
+    "source": "Credentials",
+    "url": "https://anjalipawar.com/#credentials",
+    "text": "Anjali's education (degree): Bachelor of Engineering - Electronics and Communication, Rajiv Gandhi Proudyogiki Vishwavidyalaya University, India, 2009 - 2013."
+  },
+  {
+    "id": "blog",
+    "source": "Blog",
+    "url": "https://anjalipawar.com/blog/",
+    "text": "Anjali Pawar writes short essays on how quality keeps up with AI: testing, QA leadership and AI quality. All posts are on the blog."
+  },
+  {
+    "id": "faq-ai-testing",
+    "source": "About",
+    "url": "https://anjalipawar.com/#about",
+    "text": "FAQ: What has Anjali done in AI testing? In the current Founding QA role, Anjali set the test strategy for AI features, including evaluating non-deterministic LLM output. She also uses AI-assisted testing, with tools like Claude, Cursor, GitHub Copilot, Playwright MCP and TestRigor. She has 2 years in AI testing: AI-assisted testing, and testing non-deterministic LLM output with Promptfoo, DeepEval and LLM-as-a-Judge."
+  },
+  {
+    "id": "faq-playwright",
+    "source": "About",
+    "url": "https://anjalipawar.com/#about",
+    "text": "FAQ: What is Anjali's experience with Playwright? Anjali has 5 years of Playwright automation. At EdCast she built 300+ Playwright scripts, and at Cornerstone OnDemand she took a manual-only QA function to full Playwright automation wired into CI/CD. She also built a Playwright MCP Test Agent, and is currently integrating Playwright MCP into the automation framework."
+  },
+  {
+    "id": "faq-years",
+    "source": "About",
+    "url": "https://anjalipawar.com/#about",
+    "text": "FAQ: How many years of experience does Anjali have? Anjali has 12+ years of experience in QA engineering, building quality into SaaS platforms."
+  },
+  {
+    "id": "faq-languages",
+    "source": "Expertise",
+    "url": "https://anjalipawar.com/#expertise",
+    "text": "FAQ: Which programming languages does Anjali know? Does she know Python or JavaScript? Yes, Anjali knows Java, Python and JavaScript."
+  },
+  {
+    "id": "faq-projects",
+    "source": "Projects",
+    "url": "https://anjalipawar.com/#projects",
+    "text": "FAQ: What projects has Anjali built? You can see all of Anjali's projects in the Projects section of this website. She is currently working on the AI Food & Fitness Companion project."
+  }
+]
