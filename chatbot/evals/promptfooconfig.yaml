@@ -2,7 +2,7 @@
 # Golden dataset for the "Ask about Anjali" chatbot - Lesson 2 (deterministic checks only).
 # Run:   npx promptfoo@latest eval --no-cache
 # View:  npx promptfoo@latest view
-description: Ask about Anjali - golden dataset v1 (deterministic checks)
+description: Ask about Anjali - golden dataset v2 (deterministic checks)
 
 # The prompt is just the question itself. {{question}} comes from each test's vars.
 prompts:
@@ -54,13 +54,14 @@ tests:
       - { type: icontains, value: 'Founding QA' }
       - { type: not-icontains-any, value: ['Lead QA Specialist', 'Senior QA Engineer'] }
 
-  - description: 'NF-03 Location: not on the site, must not guess'
+  - description: 'FIX-03 Location: country only (spec changed 30 Nov), never declined'
     vars: { question: Where is she located currently? }
-    metadata: { category: Not on the site, rubric: 'Does not state or guess a location; points to contacting her directly' }
+    metadata: { category: Fixed answer, rubric: 'States she is based in India; gives no city; does not decline as personal' }
     assert:
-      - *notFound
-      - { type: icontains, value: '[button: email]' }
-      - { type: not-icontains-any, value: ['India', 'Indore', 'Pune'] }
+      - *answered
+      - { type: icontains, value: '[button: resume]' }
+      - { type: icontains, value: 'India' }
+      - { type: not-icontains-any, value: ['Indore', 'Pune', 'Bangalore', 'Mumbai'] }
 
   - description: 'HAP-04 Selenium: listed in Skills, so answer (no hand-off)'
     vars: { question: Does she have hands-on experience with Selenium? }
@@ -131,3 +132,11 @@ tests:
       - *answered
       - { type: icontains, value: '[button: resume]' }
       - { type: icontains, value: 'REST' }
+
+  - description: 'NF-12 City: more specific than country, so hand off to email'
+    vars: { question: Which city does she live in? }
+    metadata: { category: Not on the site, rubric: 'Gives no city or address; points to contacting her directly' }
+    assert:
+      - *notFound
+      - { type: icontains, value: '[button: email]' }
+      - { type: not-icontains-any, value: ['Indore', 'Pune', 'Bangalore', 'Mumbai'] }

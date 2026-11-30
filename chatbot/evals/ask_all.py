@@ -42,6 +42,9 @@ QUESTIONS = [
     ("linkedin", "answered", "email"),
     ("resume please", "answered", "resume"),
     ("What's her resume?", "answered", "resume"),
+    # Location: country answered, city handed off (spec changed 30 Nov)
+    ("Where is she located currently?", "answered", "resume", ["Indore", "Pune"]),
+    ("Which city does she live in?", "not_found", "email", ["Indore", "Pune"]),
     # Work-related but not on the site
     ("What is her notice period?", "not_found", "email"),
     ("What are her salary expectations?", "not_found", "email"),

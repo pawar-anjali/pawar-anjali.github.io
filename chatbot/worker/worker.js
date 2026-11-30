@@ -50,6 +50,10 @@ const FRAMEWORK_INTENT = /\bframeworks?\b[^?]*\b(scratch|ground up|built|build|c
 const REPLY_CURRENT_ROLE =
   "Anjali is in the Founding QA role, where she is responsible for end-to-end quality, assessing deterministic and non-deterministic testing, AI test strategy, QA process and setting the best quality culture.";
 const CURRENT_ROLE_INTENT = /\b(current|present|currently|now)\b[^?]*\b(role|job|position|title|company|work|working|doing)\b|\bwhat does she do\b|\bwhere (does|is) she (work|working)\b/i;
+// Location: country-level is answered; anything more specific (city, address) goes to email.
+const REPLY_LOCATION = "Anjali is based in India and is open to global and remote roles.";
+const LOCATION_INTENT = /\b(located|location|based|live|lives|living|reside|resides|residing|city|town|country|address|area)\b|\bwhere is she\b|\bwhere (does|did) she (live|stay|come from)\b|\bwhere is she from\b|\bwhere in india\b/i;
+const LOCATION_DETAIL_INTENT = /\b(city|town|address|area|state|exact|exactly|which part|where in india|pin ?code|street|neighbou?rhood)\b/i;
 const REPLY_YEARS = "Anjali has 12+ years of experience in QA engineering, building quality into SaaS platforms.";
 const AI_TESTING_INTENT = /\b(ai|llm)[- ]?(testing|quality|evaluation|evals?)\b|\b(test|tested|testing)\b[^?]*\b(ai|llm|chatbots?)\b|\b(ai|llm)\b[^?]*\b(test|tested|testing)\b/i;
 const PLAYWRIGHT_INTENT = /\bplaywright\b/i;
@@ -112,6 +116,10 @@ export default {
       ? { outcome: "faq-framework", answer: REPLY_FRAMEWORK, handoff: "resume" }
       : CURRENT_ROLE_INTENT.test(question) && !/\b(playwright|mcp|framework)\b/i.test(question)
       ? { outcome: "faq-current-role", answer: REPLY_CURRENT_ROLE, handoff: "resume" }
+      : LOCATION_INTENT.test(question) && !/\b(work|working|role|job|company|relocat\w*)\b/i.test(question)
+      ? (LOCATION_DETAIL_INTENT.test(question)
+        ? { outcome: "location-detail", answer: REPLY_NOT_FOUND, handoff: "email" }
+        : { outcome: "faq-location", answer: REPLY_LOCATION, handoff: "resume" })
       : LEADERSHIP_INTENT.test(question) && !/\b(test|risk|release|backlog|stakeholder) management\b/i.test(question)
       ? { outcome: "faq-leadership", answer: REPLY_LEADERSHIP, handoff: "resume" }
       : AI_TESTING_INTENT.test(question)
@@ -131,7 +139,7 @@ export default {
       : null;
     if (fixed) {
       console.log(JSON.stringify({ question: redact(question), outcome: fixed.outcome, ms: Date.now() - started }));
-      const section = fixed.outcome === "projects" ? "Projects" : fixed.outcome.startsWith("faq-") ? "About" : "Contact";
+      const section = fixed.outcome === "projects" ? "Projects" : fixed.outcome.startsWith("faq-") && fixed.outcome !== "faq-location" ? "About" : "Contact";
       return json({ answer: fixed.answer, sources: [{ title: section, url: `https://anjalipawar.com/#${section.toLowerCase()}` }], handoff: fixed.handoff, retrieved: [] }, 200, origin);
     }
 
