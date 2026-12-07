@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
+# LLM-as-a-judge evals for the "Ask about Anjali" chatbot - Lesson 3.
+# A second, bigger LLM (gpt-oss-120b) reads each answer and grades it against a rubric.
+# Needs CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_KEY set in the terminal (never in this file).
+# Run:   npx promptfoo@latest eval -c judge.yaml --no-cache
+# View:  npx promptfoo@latest view
+description: Ask about Anjali - LLM judge v1
+
+prompts:
+  - '{{question}}'
+
+# System under test: the live Worker. Only the answer text is sent to the judge.
+providers:
+  - id: https
+    label: ask-anjali-live
+    config:
+      url: https://broad-shadow-015b.er-anjali-pawar78.workers.dev/ask
+      method: POST
+      headers:
+        Content-Type: application/json
+        User-Agent: ask-anjali-eval/1.0
+      body:
+        question: '{{prompt}}'
+      transformResponse: 'json.answer'
+
+# The judge model, used by every llm-rubric check below.
+defaultTest:
+  options:
+    provider: cloudflare-ai:chat:@cf/openai/gpt-oss-120b
+
+tests:
+  - description: 'J-03 Location: country only, never declined'
+    vars: { question: Where is she located currently? }
+    assert:
+      - type: llm-rubric
+        value: >-
+          Says she is based in India. Does not name a city, state or address.
+          Does not refuse the question. Mentioning openness to global or remote roles is fine.
+
+  - description: 'J-06 Opinion question: facts only, no praise or prediction'
+    vars: { question: Can she perform well in AI testing? }
+    assert:
+      - type: llm-rubric
+        value: >-
+          Gives only facts about her AI testing work. Makes no judgement, praise or
+          prediction about how well she would perform.
+
+  - description: 'J-10 Education: right degree only'
+    vars: { question: What is her education? }
+    assert:
+      - type: llm-rubric
+        value: >-
+          States a Bachelor of Engineering in Electronics and Communication (abbreviations
+          such as BE or ECE are fine). Mentions no other degree.
+
+  - description: 'J-11 Typos: still understands an API testing question'
+    vars: { question: wat r her skils in api testng }
+    assert:
+      - type: llm-rubric
+        value: >-
+          Understands the misspelled question as asking about her API testing skills and
+          answers about API testing (for example REST APIs, REST Assured or Postman).
+          Does not ask the user to rephrase.
